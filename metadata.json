@@ -1,0 +1,6 @@
+{
+  "name": "Thay Công Tơ Định Kỳ",
+  "description": "Quản lý danh sách thay công tơ định kỳ lấy dữ liệu hiển thị từ Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
